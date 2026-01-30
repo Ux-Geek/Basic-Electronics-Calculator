@@ -1,0 +1,5 @@
+{
+  "name": "ElectroCalc Pro Dashboard",
+  "description": "A comprehensive suite of electronics calculators for engineers, featuring 555 Timers, RC/RL Time Constants, ADC Resolution, and LC Resonance tools with real-time visualizations.",
+  "requestFramePermissions": []
+}
